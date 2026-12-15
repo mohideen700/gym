@@ -1,0 +1,29 @@
+:root {
+  /* Core Palette — Strict 60 / 25 / 10 / 5 Distribution */
+  --iron-black: #0d0d0d;
+  --iron-elevated: #141414;
+  --graphite: #262626;
+  --graphite-border: #333333;
+  --chalk: #f5f5f5;
+  --chalk-muted: #b3b3b3;
+  --chalk-dim: #7a7a7a;
+  --volt-lime: #d4ff3a;
+  --volt-lime-hover: #c2f022;
+  --btn-text: #111111;
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Radii & Spacing */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --container-max: 1240px;
+  --nav-height: 76px;
+
+  /* Motion */
+  --ease-athletic: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-athletic);
+  --transition-base: 280ms var(--ease-athletic);
+  --transition-slow: 600ms var(--ease-athletic);
+}

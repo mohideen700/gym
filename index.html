@@ -1,0 +1,1050 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IRONVOLT — Train Harder. Get Stronger.</title>
+    <meta
+      name="description"
+      content="IRONVOLT Performance Athletic Club. Built for strength, designed for results. Explore strength training, HIIT, personal coaching, and membership plans."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700;1,800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/tokens.css" />
+    <link rel="stylesheet" href="styles/global.css" />
+    <script defer src="js/data.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <!-- Sticky Navigation -->
+    <header id="navbar" class="navbar">
+      <div class="container navbar__inner">
+        <a href="#top" class="brand-logo" aria-label="IRONVOLT Home">
+          <span class="brand-logo__mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+            </svg>
+          </span>
+          <span class="brand-logo__text">IRON<span class="text-lime">VOLT</span></span>
+        </a>
+
+        <nav class="navbar__links" aria-label="Primary navigation">
+          <a href="#about" class="navbar__link">About</a>
+          <a href="#programs" class="navbar__link">Programs</a>
+          <a href="#why-us" class="navbar__link">Why Us</a>
+          <a href="#memberships" class="navbar__link">Memberships</a>
+          <a href="#testimonials" class="navbar__link">Stories</a>
+        </nav>
+
+        <div class="navbar__actions">
+          <button type="button" class="btn btn--primary btn--sm" data-open-join data-plan="pro">
+            JOIN NOW
+          </button>
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="navbar__menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <svg id="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+            <svg id="icon-close" class="hidden" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer hidden" role="dialog" aria-label="Mobile navigation">
+      <div class="mobile-drawer__links">
+        <a href="#about" class="mobile-drawer__link">About</a>
+        <a href="#programs" class="mobile-drawer__link">Programs</a>
+        <a href="#why-us" class="mobile-drawer__link">Why Us</a>
+        <a href="#memberships" class="mobile-drawer__link">Memberships</a>
+        <a href="#testimonials" class="mobile-drawer__link">Stories</a>
+      </div>
+      <button type="button" class="btn btn--primary btn--lg btn--full" data-open-join data-plan="pro">
+        JOIN NOW
+      </button>
+    </div>
+
+    <main>
+      <!-- 1. Hero Section -->
+      <section id="top" class="hero">
+        <div class="hero__media" aria-hidden="true">
+          <img
+            src="images/hero-gym.jpg"
+            alt="Athletes training with heavy barbells in a dark gym under dramatic lighting"
+            class="hero__img"
+          />
+          <div class="hero__overlay"></div>
+        </div>
+
+        <div class="container hero__content">
+          <div class="hero__badge">
+            <span class="hero__badge-dot" aria-hidden="true"></span>
+            <span>HIGH-PERFORMANCE ATHLETIC CLUB · 24/7 ACCESS</span>
+          </div>
+
+          <h1 class="heading-xl hero__title">
+            TRAIN HARDER.
+            <span class="hero__title-accent">GET STRONGER.</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Push your limits. Build strength. Transform your body. Become the strongest version of
+            yourself.
+          </p>
+
+          <div class="hero__ctas">
+            <button type="button" class="btn btn--primary btn--lg" data-open-join data-plan="pro">
+              JOIN NOW
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <polyline points="12 5 19 12 12 19" />
+              </svg>
+            </button>
+            <a href="#memberships" class="btn btn--secondary btn--lg">EXPLORE MEMBERSHIPS</a>
+          </div>
+
+          <div class="hero__bottom-bar">
+            <div class="hero__metrics">
+              <div>
+                <div class="hero__metric-val">28,000+</div>
+                <div class="hero__metric-lbl">Sq Ft Training Floor</div>
+              </div>
+              <div>
+                <div class="hero__metric-val">18</div>
+                <div class="hero__metric-lbl">Pro Strength Coaches</div>
+              </div>
+              <div>
+                <div class="hero__metric-val">24/7</div>
+                <div class="hero__metric-lbl">Member Access</div>
+              </div>
+            </div>
+
+            <a href="#about" class="hero__scroll">
+              <span>Scroll to explore</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="7" y1="7" x2="17" y2="17" />
+                <polyline points="17 7 17 17 7 17" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. About Us -->
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div class="about__copy reveal">
+            <div>
+              <span class="eyebrow">About Ironvolt</span>
+              <h2 class="heading-lg">
+                BUILT FOR STRENGTH. <span class="text-lime">DESIGNED FOR RESULTS.</span>
+              </h2>
+            </div>
+
+            <p class="lead">
+              IRONVOLT was engineered for individuals who refuse to settle for average. Every square
+              foot of our 28,000-square-foot performance floor is built around progressive overload,
+              uncompromising equipment quality, and measurable athletic progress.
+            </p>
+
+            <p class="lead">
+              From competition-calibrated Olympic lifting platforms and a 40-meter prowler turf
+              track to precision hypertrophy machines and an infrared recovery suite, our commitment
+              is simple: eliminate distractions and give you every tool required to build real
+              strength and lasting discipline.
+            </p>
+
+            <div class="about__stats">
+              <div class="stat-card">
+                <div class="stat-card__value">28,000<span class="stat-card__unit">SQ FT</span></div>
+                <div class="stat-card__label">Industrial Performance Floor</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-card__value">24/7<span class="stat-card__unit">ACCESS</span></div>
+                <div class="stat-card__label">Biometric Member Entry</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-card__value">18<span class="stat-card__unit">COACHES</span></div>
+                <div class="stat-card__label">CSCS &amp; Pro-Level Trainers</div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-card__value">100%<span class="stat-card__unit">CALIBRATED</span></div>
+                <div class="stat-card__label">Competition Racks &amp; Plates</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="about__visual reveal">
+            <div class="about__frame">
+              <img
+                src="images/about-facility.jpg"
+                alt="IRONVOLT luxury dark performance gym interior with matte black racks and turf track"
+                class="about__img"
+                loading="lazy"
+              />
+              <div class="about__caption-bar">
+                <span>PERFORMANCE FLOOR // SECTOR 01</span>
+                <span class="text-lime">CALIBRATED IRON &amp; TURF</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Our Training Programs -->
+      <section id="programs" class="section programs-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Our Training Programs</span>
+              <h2 class="heading-lg">
+                DISCIPLINES THAT <span class="text-lime">FORGE RESULTS</span>
+              </h2>
+            </div>
+            <p class="lead">
+              Six specialized training tracks engineered to build raw strength, torch body fat, and
+              elevate total athletic output.
+            </p>
+          </div>
+
+          <div class="programs-grid">
+            <!-- 01 Strength Training -->
+            <article class="program-card reveal">
+              <div>
+                <div class="program-card__top">
+                  <div class="program-card__icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m6.5 6.5 11 11" />
+                      <path d="m21 21-1-1" />
+                      <path d="m3 3 1 1" />
+                      <path d="m18 22 4-4" />
+                      <path d="m2 6 4-4" />
+                      <path d="m3 10 7-7" />
+                      <path d="m14 21 7-7" />
+                    </svg>
+                  </div>
+                  <span class="program-card__index">01</span>
+                </div>
+                <div class="program-card__meta">
+                  <span>Barbell &amp; Power</span><span>•</span><span>60 MIN</span><span>•</span><span>MAX EFFORT</span>
+                </div>
+                <h3 class="heading-md">Strength Training</h3>
+                <p class="program-card__desc">
+                  Structured progressive overload built around squat, bench, deadlift, and heavy
+                  compound mastery on competition-grade platforms.
+                </p>
+                <div class="program-card__tags">
+                  <span class="program-card__tag">Compound Lifts</span>
+                  <span class="program-card__tag">Force Production</span>
+                  <span class="program-card__tag">Progressive Overload</span>
+                </div>
+              </div>
+              <button type="button" class="program-card__footer" data-open-join data-plan="pro" data-program="Strength Training">
+                <span>Start Strength Training</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- 02 Personal Training -->
+            <article class="program-card reveal">
+              <div>
+                <div class="program-card__top">
+                  <div class="program-card__icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <polyline points="16 11 18 13 22 9" />
+                    </svg>
+                  </div>
+                  <span class="program-card__index">02</span>
+                </div>
+                <div class="program-card__meta">
+                  <span>1-on-1 Coaching</span><span>•</span><span>60 MIN</span><span>•</span><span>CUSTOMIZED</span>
+                </div>
+                <h3 class="heading-md">Personal Training</h3>
+                <p class="program-card__desc">
+                  Dedicated biomechanics assessment, custom periodized programming, and hands-on
+                  rep-by-rep coaching engineered around your exact goals.
+                </p>
+                <div class="program-card__tags">
+                  <span class="program-card__tag">Movement Screen</span>
+                  <span class="program-card__tag">Custom Split</span>
+                  <span class="program-card__tag">Weekly Check-Ins</span>
+                </div>
+              </div>
+              <button type="button" class="program-card__footer" data-open-join data-plan="elite" data-program="Personal Training">
+                <span>Start Personal Training</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- 03 Weight Loss -->
+            <article class="program-card reveal">
+              <div>
+                <div class="program-card__top">
+                  <div class="program-card__icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="12" cy="12" r="10" />
+                      <circle cx="12" cy="12" r="6" />
+                      <circle cx="12" cy="12" r="2" />
+                    </svg>
+                  </div>
+                  <span class="program-card__index">03</span>
+                </div>
+                <div class="program-card__meta">
+                  <span>Metabolic Burn</span><span>•</span><span>50 MIN</span><span>•</span><span>HIGH OUTPUT</span>
+                </div>
+                <h3 class="heading-md">Weight Loss</h3>
+                <p class="program-card__desc">
+                  Sustainable body recomposition pairing resistance density blocks, targeted
+                  conditioning, and clear macro guidance to shed fat and retain lean muscle.
+                </p>
+                <div class="program-card__tags">
+                  <span class="program-card__tag">Fat Oxidation</span>
+                  <span class="program-card__tag">Lean Retention</span>
+                  <span class="program-card__tag">Nutrition Targets</span>
+                </div>
+              </div>
+              <button type="button" class="program-card__footer" data-open-join data-plan="pro" data-program="Weight Loss">
+                <span>Start Weight Loss</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- 04 HIIT Workouts -->
+            <article class="program-card reveal">
+              <div>
+                <div class="program-card__top">
+                  <div class="program-card__icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+                    </svg>
+                  </div>
+                  <span class="program-card__index">04</span>
+                </div>
+                <div class="program-card__meta">
+                  <span>Engine &amp; Grit</span><span>•</span><span>45 MIN</span><span>•</span><span>ALL OUT</span>
+                </div>
+                <h3 class="heading-md">HIIT Workouts</h3>
+                <p class="program-card__desc">
+                  Relentless interval blocks on assault bikes, SkiErgs, prowler sleds, and
+                  kettlebells designed to torch calories and skyrocket anaerobic capacity.
+                </p>
+                <div class="program-card__tags">
+                  <span class="program-card__tag">VO2 Max</span>
+                  <span class="program-card__tag">Sled &amp; Turf</span>
+                  <span class="program-card__tag">Heart-Rate Zones</span>
+                </div>
+              </div>
+              <button type="button" class="program-card__footer" data-open-join data-plan="pro" data-program="HIIT Workouts">
+                <span>Start HIIT Workouts</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- 05 Functional Fitness -->
+            <article class="program-card reveal">
+              <div>
+                <div class="program-card__top">
+                  <div class="program-card__icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+                    </svg>
+                  </div>
+                  <span class="program-card__index">05</span>
+                </div>
+                <div class="program-card__meta">
+                  <span>Athletic Mobility</span><span>•</span><span>55 MIN</span><span>•</span><span>DYNAMIC</span>
+                </div>
+                <h3 class="heading-md">Functional Fitness</h3>
+                <p class="program-card__desc">
+                  Multi-planar strength, core stability, rotational power, and joint resilience so
+                  your body performs at peak output inside and outside the gym.
+                </p>
+                <div class="program-card__tags">
+                  <span class="program-card__tag">Core Stability</span>
+                  <span class="program-card__tag">Explosive Power</span>
+                  <span class="program-card__tag">Joint Mobility</span>
+                </div>
+              </div>
+              <button type="button" class="program-card__footer" data-open-join data-plan="pro" data-program="Functional Fitness">
+                <span>Start Functional Fitness</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- 06 Muscle Building -->
+            <article class="program-card reveal">
+              <div>
+                <div class="program-card__top">
+                  <div class="program-card__icon" aria-hidden="true">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 14l4-4" />
+                      <path d="M3.34 19a10 10 0 1 1 17.32 0" />
+                    </svg>
+                  </div>
+                  <span class="program-card__index">06</span>
+                </div>
+                <div class="program-card__meta">
+                  <span>Hypertrophy Lab</span><span>•</span><span>65 MIN</span><span>•</span><span>HIGH VOLUME</span>
+                </div>
+                <h3 class="heading-md">Muscle Building</h3>
+                <p class="program-card__desc">
+                  Precision hypertrophy blocks utilizing plate-loaded prime machines, tempo
+                  manipulation, and mechanical tension to sculpt dense athletic muscle.
+                </p>
+                <div class="program-card__tags">
+                  <span class="program-card__tag">Mechanical Tension</span>
+                  <span class="program-card__tag">Time Under Tension</span>
+                  <span class="program-card__tag">Symmetry</span>
+                </div>
+              </div>
+              <button type="button" class="program-card__footer" data-open-join data-plan="pro" data-program="Muscle Building">
+                <span>Start Muscle Building</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7" />
+                  <polyline points="7 7 17 7 17 17" />
+                </svg>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Why Choose Us -->
+      <section id="why-us" class="section">
+        <div class="container why-grid">
+          <div class="why__sticky reveal">
+            <span class="eyebrow">Why Choose Us</span>
+            <h2 class="heading-lg">
+              MORE THAN A GYM. <span class="text-lime">A MINDSET.</span>
+            </h2>
+            <p class="lead why__lead">
+              Atmosphere dictates intensity. We built an iron-focused environment where world-class
+              coaching, elite hardware, and relentless standards come together.
+            </p>
+
+            <div class="why__image-card">
+              <img
+                src="images/conditioning.jpg"
+                alt="Athlete driving a heavy prowler sled across dark gym turf"
+                class="why__image"
+                loading="lazy"
+              />
+              <div class="why__image-overlay">
+                <p class="why__image-quote">
+                  DISCIPLINE BEATS MOTIVATION <span class="text-lime">EVERY SINGLE DAY.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pillars-list">
+            <article class="pillar-item reveal">
+              <div class="pillar-item__num">01</div>
+              <div>
+                <h3 class="pillar-item__title">Expert Personal Trainers</h3>
+                <p class="pillar-item__desc">
+                  Certified strength coaches, former competitive athletes, and sports specialists who
+                  push your form, intensity, and accountability every session.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-item reveal">
+              <div class="pillar-item__num">02</div>
+              <div>
+                <h3 class="pillar-item__title">Premium Equipment</h3>
+                <p class="pillar-item__desc">
+                  Calibrated Eleiko &amp; Rogue barbells, custom matte-black half racks, 40-meter
+                  turf lanes, prime plate-loaded machines, and dedicated recovery zones.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-item reveal">
+              <div class="pillar-item__num">03</div>
+              <div>
+                <h3 class="pillar-item__title">Personalised Workout Plans</h3>
+                <p class="pillar-item__desc">
+                  No cookie-cutter templates. Your training split, load progression, and
+                  conditioning blocks adapt to your baseline strength and lifestyle.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-item reveal">
+              <div class="pillar-item__num">04</div>
+              <div>
+                <h3 class="pillar-item__title">Supportive Fitness Community</h3>
+                <p class="pillar-item__desc">
+                  Train alongside focused, disciplined members who respect the grind, celebrate
+                  personal records, and raise the energy in every room.
+                </p>
+              </div>
+            </article>
+
+            <article class="pillar-item reveal">
+              <div class="pillar-item__num">05</div>
+              <div>
+                <h3 class="pillar-item__title">Results-Driven Training</h3>
+                <p class="pillar-item__desc">
+                  InBody composition tracking, strength benchmarks every 6 weeks, and measurable
+                  performance metrics so progress is never left to guesswork.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Membership Plans -->
+      <section id="memberships" class="section memberships-section">
+        <div class="container">
+          <div class="section-header section-header--center reveal">
+            <span class="eyebrow">Membership Plans</span>
+            <h2 class="heading-lg">
+              COMMIT TO YOUR <span class="text-lime">STRONGEST SELF</span>
+            </h2>
+            <p class="lead">
+              Transparent tiers with zero hidden enrollment traps. Choose your level of coaching,
+              class intensity, and recovery access.
+            </p>
+
+            <div class="billing-toggle" role="group" aria-label="Billing frequency">
+              <button type="button" class="billing-toggle__btn is-active" data-cycle="monthly">
+                Monthly
+              </button>
+              <button type="button" class="billing-toggle__btn" data-cycle="annual">
+                Annual
+              </button>
+              <span class="billing-toggle__save">Save 17%</span>
+            </div>
+          </div>
+
+          <div class="plans-grid">
+            <!-- Basic Plan -->
+            <article class="plan-card reveal">
+              <div>
+                <span class="plan-card__badge">Foundation</span>
+                <h3 class="plan-card__name">Basic</h3>
+                <p class="plan-card__tagline">
+                  Full access to the iron floor and essential athletic zones.
+                </p>
+
+                <div class="plan-card__price-row">
+                  <span class="plan-card__currency">$</span>
+                  <span class="plan-card__price" data-plan-price="basic">49</span>
+                  <span class="plan-card__period" data-plan-period>/ month</span>
+                </div>
+
+                <ul class="plan-card__features">
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>24/7 biometric gym floor access</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Olympic lifting &amp; turf conditioning zones</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Locker rooms &amp; rainfall showers</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>1 baseline fitness assessment</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>IRONVOLT mobile workout tracker</span>
+                  </li>
+                </ul>
+              </div>
+
+              <button type="button" class="btn btn--primary btn--full" data-open-join data-plan="basic">
+                JOIN NOW
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Pro Plan (Recommended) -->
+            <article class="plan-card plan-card--recommended reveal">
+              <div>
+                <span class="plan-card__badge">Recommended</span>
+                <h3 class="plan-card__name">Pro</h3>
+                <p class="plan-card__tagline">
+                  Unlimited classes, custom programming, and accelerated results.
+                </p>
+
+                <div class="plan-card__price-row">
+                  <span class="plan-card__currency">$</span>
+                  <span class="plan-card__price" data-plan-price="pro">89</span>
+                  <span class="plan-card__period" data-plan-period>/ month</span>
+                </div>
+
+                <ul class="plan-card__features">
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Everything in Basic 24/7 access</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Unlimited HIIT, Strength &amp; Functional classes</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Personalised 6-week workout programming</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Monthly InBody 770 composition scan</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Infrared sauna &amp; cold plunge recovery suite</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>2 guest passes per month</span>
+                  </li>
+                </ul>
+              </div>
+
+              <button type="button" class="btn btn--primary btn--full" data-open-join data-plan="pro">
+                JOIN NOW
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+
+            <!-- Elite Plan -->
+            <article class="plan-card reveal">
+              <div>
+                <span class="plan-card__badge">Peak Performance</span>
+                <h3 class="plan-card__name">Elite</h3>
+                <p class="plan-card__tagline">
+                  Private coaching, nutrition strategy, and VIP performance care.
+                </p>
+
+                <div class="plan-card__price-row">
+                  <span class="plan-card__currency">$</span>
+                  <span class="plan-card__price" data-plan-price="elite">159</span>
+                  <span class="plan-card__period" data-plan-period>/ month</span>
+                </div>
+
+                <ul class="plan-card__features">
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Everything in Pro membership</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>4 private 1-on-1 personal training sessions / mo</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Custom macro &amp; nutrition coaching roadmap</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Priority class booking &amp; dedicated locker</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Weekly coach form &amp; progress review</span>
+                  </li>
+                  <li class="plan-card__feature">
+                    <svg class="plan-card__check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                    <span>Unlimited guest passes &amp; recovery lounge</span>
+                  </li>
+                </ul>
+              </div>
+
+              <button type="button" class="btn btn--primary btn--full" data-open-join data-plan="elite">
+                JOIN NOW
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Transformation Section -->
+      <section id="transformation" class="section transformation">
+        <div class="transformation__media" aria-hidden="true">
+          <img
+            src="images/transformation.jpg"
+            alt="Athlete slamming heavy battle ropes in dramatic dark studio lighting"
+            class="transformation__img"
+            loading="lazy"
+          />
+          <div class="transformation__overlay"></div>
+        </div>
+
+        <div class="container">
+          <div class="transformation__content reveal">
+            <span class="eyebrow">12-Week Transformation</span>
+            <h2 class="heading-lg">
+              YOUR TRANSFORMATION <span class="text-lime">STARTS HERE.</span>
+            </h2>
+            <p class="lead transformation__lead">
+              Real change is earned one rep, one set, and one disciplined week at a time. Step
+              inside with a goal—our coaches, programming, and relentless floor energy will guide
+              every stage of your evolution.
+            </p>
+
+            <div class="transformation__milestones">
+              <div class="milestone-box">
+                <div class="milestone-box__phase">Weeks 01–04</div>
+                <div class="milestone-box__title">Foundation &amp; Form</div>
+              </div>
+              <div class="milestone-box">
+                <div class="milestone-box__phase">Weeks 05–08</div>
+                <div class="milestone-box__title">Power &amp; Volume</div>
+              </div>
+              <div class="milestone-box">
+                <div class="milestone-box__phase">Weeks 09–12</div>
+                <div class="milestone-box__title">Peak Condition</div>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="btn btn--primary btn--lg"
+              data-open-join
+              data-plan="pro"
+              data-program="Weight Loss"
+            >
+              START YOUR TRANSFORMATION
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Testimonials -->
+      <section id="testimonials" class="section">
+        <div class="container">
+          <div class="section-header reveal">
+            <div>
+              <span class="eyebrow">Member Stories</span>
+              <h2 class="heading-lg">
+                PROVEN ON THE <span class="text-lime">TRAINING FLOOR</span>
+              </h2>
+            </div>
+            <p class="lead">
+              Hundreds of members hitting new personal records, dropping body fat, and transforming
+              their daily discipline.
+            </p>
+          </div>
+
+          <div class="testimonials-grid">
+            <article class="testimonial-card reveal">
+              <div>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </div>
+                <p class="testimonial-card__quote">
+                  &ldquo;The moment you step onto the floor at IRONVOLT, excuses disappear. The
+                  coaches dialed in my squat mechanics in week one and helped me hit strength
+                  numbers I chased for years.&rdquo;
+                </p>
+                <span class="testimonial-card__result">+65 lb Deadlift · -11% Body Fat</span>
+              </div>
+
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar" aria-hidden="true">MV</div>
+                <div>
+                  <div class="testimonial-card__name">Marcus Vance</div>
+                  <div class="testimonial-card__role">Pro Member · 14 Months</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card reveal">
+              <div>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </div>
+                <p class="testimonial-card__quote">
+                  &ldquo;Dark, focused, zero ego, pure work. My personalized plan balanced heavy
+                  lifting with HIIT conditioning without burning me out. Best investment I have made
+                  in my confidence.&rdquo;
+                </p>
+                <span class="testimonial-card__result">-22 lbs · First Unassisted Pull-Ups</span>
+              </div>
+
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar" aria-hidden="true">ER</div>
+                <div>
+                  <div class="testimonial-card__name">Elena Rostova</div>
+                  <div class="testimonial-card__role">Elite Member · 9 Months</div>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card reveal">
+              <div>
+                <div class="testimonial-card__stars" aria-label="5 out of 5 stars">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="#D4FF3A"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>
+                </div>
+                <p class="testimonial-card__quote">
+                  &ldquo;The equipment quality is unmatched—calibrated bars, sled turf, and recovery
+                  cold plunges under one roof. The community pushes you to show up even on the
+                  hardest days.&rdquo;
+                </p>
+                <span class="testimonial-card__result">Sub-19 Min 5K · +14 lbs Lean Mass</span>
+              </div>
+
+              <div class="testimonial-card__author">
+                <div class="testimonial-card__avatar" aria-hidden="true">DB</div>
+                <div>
+                  <div class="testimonial-card__name">Devon Brooks</div>
+                  <div class="testimonial-card__role">Pro Member · 2 Years</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Final CTA Section -->
+      <section class="final-cta">
+        <div class="container">
+          <div class="final-cta__box reveal">
+            <span class="eyebrow">No Excuses · No Delays</span>
+            <h2 class="heading-xl">
+              STOP WAITING. <span class="text-lime">START TRAINING.</span>
+            </h2>
+            <p class="final-cta__sub">Your stronger version starts today.</p>
+            <button type="button" class="btn btn--primary btn--lg" data-open-join data-plan="pro">
+              JOIN NOW
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 9. Footer -->
+    <footer id="footer" class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div>
+            <a href="#top" class="brand-logo" aria-label="IRONVOLT Home">
+              <span class="brand-logo__mark" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.75" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+              </span>
+              <span class="brand-logo__text">IRON<span class="text-lime">VOLT</span></span>
+            </a>
+
+            <p class="footer__tagline">
+              Built for strength. Engineered for discipline. Powered by results.
+            </p>
+
+            <div class="footer__socials" aria-label="Social media links">
+              <a href="#footer" class="footer__social-pill" aria-label="Instagram: @ironvoltfit">Instagram</a>
+              <a href="#footer" class="footer__social-pill" aria-label="YouTube: IRONVOLT Training">YouTube</a>
+              <a href="#footer" class="footer__social-pill" aria-label="TikTok: @ironvolt.club">TikTok</a>
+              <a href="#footer" class="footer__social-pill" aria-label="Strava: IRONVOLT Club">Strava</a>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="footer__heading">Navigation</h3>
+            <ul class="footer__list">
+              <li><a href="#about" class="footer__link">About</a></li>
+              <li><a href="#programs" class="footer__link">Programs</a></li>
+              <li><a href="#why-us" class="footer__link">Why Us</a></li>
+              <li><a href="#memberships" class="footer__link">Memberships</a></li>
+              <li><a href="#transformation" class="footer__link">Transformation</a></li>
+              <li><a href="#testimonials" class="footer__link">Stories</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__heading">Contact &amp; Location</h3>
+            <ul class="footer__list">
+              <li class="footer__info-row">
+                <svg class="footer__info-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                <span>742 Forge District Blvd, Suite 100, Austin, TX 78701</span>
+              </li>
+              <li class="footer__info-row">
+                <svg class="footer__info-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+                <a href="tel:+15125550194" class="footer__link">+1 (512) 555-0194</a>
+              </li>
+              <li class="footer__info-row">
+                <svg class="footer__info-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
+                <a href="mailto:join@ironvoltfit.com" class="footer__link">join@ironvoltfit.com</a>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="footer__heading">Opening Hours</h3>
+            <ul class="footer__list">
+              <li class="footer__hours-row">
+                <span class="footer__hours-days">Mon – Fri</span>
+                <span>5:00 AM – 11:00 PM</span>
+              </li>
+              <li class="footer__hours-row">
+                <span class="footer__hours-days">Sat – Sun</span>
+                <span>6:00 AM – 9:00 PM</span>
+              </li>
+              <li class="footer__hours-row">
+                <span class="footer__hours-days">Members</span>
+                <span>24/7 Keycard Access</span>
+              </li>
+              <li class="footer__info-row footer__info-row--spaced">
+                <svg class="footer__info-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                <span>365 Days Biometric Member Entry</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <span>&copy; <span id="footer-year">2026</span> IRONVOLT Athletic Club. All rights reserved.</span>
+          <span>Train Harder. Get Stronger.</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Interactive Join Membership Modal -->
+    <div id="join-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="join-modal-title">
+      <div class="modal-panel">
+        <button id="modal-close-btn" type="button" class="modal-close" aria-label="Close membership form">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.25" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+
+        <div id="modal-form-view">
+          <span class="eyebrow">Claim Your Pass</span>
+          <h2 id="join-modal-title" class="heading-md">
+            START YOUR <span class="text-lime">IRONVOLT</span> MEMBERSHIP
+          </h2>
+          <p class="modal-subtitle">
+            Lock in your tier and schedule your complimentary baseline strength assessment.
+          </p>
+
+          <form id="join-form" class="modal-form">
+            <div class="form-field">
+              <label>Select Plan (<span id="modal-cycle-label">monthly</span>)</label>
+              <div class="tier-selector">
+                <button type="button" class="tier-option" data-tier="basic">
+                  <div class="tier-option__name">Basic</div>
+                  <div class="tier-option__price">$49/mo</div>
+                </button>
+                <button type="button" class="tier-option is-selected" data-tier="pro">
+                  <div class="tier-option__name">Pro</div>
+                  <div class="tier-option__price">$89/mo</div>
+                </button>
+                <button type="button" class="tier-option" data-tier="elite">
+                  <div class="tier-option__name">Elite</div>
+                  <div class="tier-option__price">$159/mo</div>
+                </button>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="join-program">Primary Training Focus</label>
+              <select id="join-program" class="form-select">
+                <option value="Strength Training">Strength Training</option>
+                <option value="Personal Training">Personal Training</option>
+                <option value="Weight Loss">Weight Loss</option>
+                <option value="HIIT Workouts">HIIT Workouts</option>
+                <option value="Functional Fitness">Functional Fitness</option>
+                <option value="Muscle Building">Muscle Building</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="join-name">Full Name</label>
+              <input id="join-name" type="text" required placeholder="Alex Mercer" class="form-input" />
+            </div>
+
+            <div class="form-field">
+              <label for="join-email">Email Address</label>
+              <input id="join-email" type="email" required placeholder="alex@example.com" class="form-input" />
+            </div>
+
+            <div class="form-field">
+              <label for="join-phone">Phone Number</label>
+              <input id="join-phone" type="tel" required placeholder="+1 (512) 555-0148" class="form-input" />
+            </div>
+
+            <button id="modal-submit-btn" type="submit" class="btn btn--primary btn--lg btn--full">
+              JOIN NOW — $89/MO
+            </button>
+          </form>
+        </div>
+
+        <div id="modal-success-view" class="modal-success hidden">
+          <div class="modal-success__icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
+          </div>
+          <h2 class="heading-md">
+            WELCOME TO THE FLOOR, <span id="success-athlete-name" class="text-lime">ATHLETE</span>
+          </h2>
+          <p class="modal-success__msg">
+            Your <strong id="success-plan-summary">Pro (monthly)</strong> onboarding pass for
+            <strong id="success-program-summary">Strength Training</strong> is reserved.
+            Confirmation details have been prepared for
+            <strong id="success-email-summary">you</strong>.
+          </p>
+          <button id="modal-done-btn" type="button" class="btn btn--primary btn--full">
+            BACK TO IRONVOLT
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
